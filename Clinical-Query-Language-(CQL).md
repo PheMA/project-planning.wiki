@@ -1,0 +1,5 @@
+* [Online editor / test tool](http://cql-online.esacinc.com/)
+* [CQL formatting and usage wiki](https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki/wiki)
+* [HL7 CQL standard](http://www.hl7.org/implement/standards/product_brief.cfm?product_id=400)
+* [CQL on GitHub](https://github.com/cqframework/clinical_quality_language)
+* [CQL engine](https://github.com/DBCG/cql_engine)
