@@ -9,3 +9,6 @@ Welcome to the project-planning wiki!
 ## Technologies
 * [[OHDSI|OHDSI]]
 * [[i2b2|i2b2]]
+
+## Phenotypes
+* [[Test Phenotypes|Test Phenotypes]]
