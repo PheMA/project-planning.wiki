@@ -9,9 +9,9 @@ No NLP:
 1. Statins and Mace – just a keyword search of problem list, so not really “NLP”
  
 Need NLP:
+1. Heart Failure – minimal NLP to get ejection fraction from echocardiogram reports which is not too hard
 1. Diverticulosis and diverticulitis - NLP of colonoscopy reports which are less structured
 1. Colon Polyps – NLP of colonoscopy pathology reports which tend to be very structured
-1. Heart Failure – minimal NLP to get ejection fraction from echocardiogram reports which is not too hard
 1. CAAD – NLP of carotid artery ultrasound reports
 1. Appendicitis – NLP of appendectomy pathology reports
 1. C. Diff– NLP of progress notes for positive mentions of infection w/ this bacteria,  & also to find nursing home status
